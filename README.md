@@ -8,7 +8,6 @@
 | Yassin Azhary | 22002539 | T3 | yassinazhary |
 | Mohamed Adel | 22002506 | T3 | MohamedAdel610 |
 | Omar Elfeky | 22002522 | T3 | OmarAlfeky |
-| [Member 5 name] | [ID] | T3 | [username] |
 
 ## 2. The idea
 
