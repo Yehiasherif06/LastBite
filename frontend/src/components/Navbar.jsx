@@ -1,12 +1,32 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { getUser, logout } from '../auth.js';
 
 function Navbar() {
+  const navigate = useNavigate();
+  useLocation(); // makes the navbar refresh every time the page changes
+  const user = getUser();
+
+  const handleLogout = () => {
+    logout();
+    navigate('/login');
+  };
+
   return (
     <nav className="navbar">
       <Link to="/" className="brand">LastBite</Link>
       <div className="nav-links">
         <Link to="/">Home</Link>
-        {/* Links to Login, Register, My shop, etc. will be added here */}
+        {user ? (
+          <>
+            <Link to="/profile">Hi, {user.name}</Link>
+            <button className="link-button" onClick={handleLogout}>Log out</button>
+          </>
+        ) : (
+          <>
+            <Link to="/login">Log in</Link>
+            <Link to="/register">Register</Link>
+          </>
+        )}
       </div>
     </nav>
   );

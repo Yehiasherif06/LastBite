@@ -107,3 +107,14 @@ button:hover {
 .error {
   color: #c62828;
 }
+.link-button {
+  background: none;
+  padding: 0;
+  font-size: 1rem;
+  color: white;
+  text-decoration: underline;
+}
+
+.link-button:hover {
+  background: none;
+}
