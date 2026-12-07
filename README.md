@@ -73,7 +73,7 @@ Everything the complete product could do. Features marked *(not in this course)*
 | 2. Manage my shop | Yassin Azhary |
 | 3. Post a deal | Mohamed Adel |
 | 4. Reserve and cancel a deal | Omar Elfeky |
-| 5. Confirm pickups | [Member 5 name] |
+| 5. Confirm pickups | Yehia Sherif |
 
 ## 5. Data model
 
