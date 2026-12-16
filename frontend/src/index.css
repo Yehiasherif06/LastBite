@@ -35,6 +35,7 @@ a {
 
 .nav-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
 }
 
@@ -168,4 +169,32 @@ label {
   display: flex;
   flex-direction: column;
   gap: 4px;
+}
+
+/* Phones: smaller navbar, and forms and cards use the full width */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 10px 14px;
+  }
+
+  .nav-links {
+    gap: 10px 14px;
+    font-size: 0.95rem;
+  }
+
+  .container {
+    padding: 14px;
+  }
+
+  .hero {
+    padding: 24px 0;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  form {
+    max-width: 100%;
+  }
 }

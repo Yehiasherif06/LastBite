@@ -177,12 +177,19 @@ cd backend
 npm install
 ```
 
-Copy `.env.example` to a new file called `.env` and fill it in:
+Copy `backend/.env.example` to a new file called `backend/.env` and fill in both variables:
 
 ```
 MONGODB_URI=<your MongoDB Atlas connection string>
 JWT_SECRET=<any long random string>
 ```
+
+| Variable | What it is for |
+|---|---|
+| `MONGODB_URI` | The connection string of the MongoDB Atlas database where users, shops, deals and reservations are saved. Copy it from Atlas: Connect → Drivers. |
+| `JWT_SECRET` | The secret used to sign and check the login tokens (JWTs). Any long random string works; keep it private. |
+
+The `.env` file is never committed. Only `.env.example` is, with the same names and no values.
 
 Start it:
 
