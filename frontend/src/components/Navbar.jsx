@@ -16,6 +16,7 @@ function Navbar() {
       <Link to="/" className="brand">LastBite</Link>
       <div className="nav-links">
         <Link to="/">Home</Link>
+        <Link to="/shops">Shops</Link>
         {user ? (
           <>
             {user.role === 'owner' && (
@@ -24,6 +25,7 @@ function Navbar() {
                 <Link to="/reservations/today">Today's reservations</Link>
               </>
             )}
+            {user.role === 'customer' && <Link to="/reservations/mine">My reservations</Link>}
             <Link to="/profile">Hi, {user.name}</Link>
             <button className="link-button" onClick={handleLogout}>Log out</button>
           </>
