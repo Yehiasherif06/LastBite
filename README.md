@@ -161,4 +161,47 @@ module.exports = mongoose.model('Reservation', reservationSchema);
 
 ## 6. Run it locally
 
-_To be completed for Submission 2._
+You need [Node.js](https://nodejs.org) (version 20 or newer) and a MongoDB Atlas database.
+
+**1. Get the code**
+
+```
+git clone https://github.com/Yehiasherif06/LastBite.git
+cd LastBite
+```
+
+**2. Set up the back end**
+
+```
+cd backend
+npm install
+```
+
+Copy `.env.example` to a new file called `.env` and fill it in:
+
+```
+MONGODB_URI=<your MongoDB Atlas connection string>
+JWT_SECRET=<any long random string>
+```
+
+Start it:
+
+```
+npm run dev
+```
+
+It should print `Server running on port 3000` and `MongoDB connected`.
+
+**3. Set up the front end**
+
+Open a second terminal, then:
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Open the address it prints, usually http://localhost:5173. The home page shows "API status: ok" when the back end is running.
+
+> On Windows PowerShell, if `npm` is blocked, use `npm.cmd` instead.
