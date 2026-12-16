@@ -18,6 +18,12 @@ function Navbar() {
         <Link to="/">Home</Link>
         {user ? (
           <>
+            {user.role === 'owner' && (
+              <>
+                <Link to="/my-shop">My shop</Link>
+                <Link to="/reservations/today">Today's reservations</Link>
+              </>
+            )}
             <Link to="/profile">Hi, {user.name}</Link>
             <button className="link-button" onClick={handleLogout}>Log out</button>
           </>

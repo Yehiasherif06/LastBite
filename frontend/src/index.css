@@ -118,3 +118,16 @@ button:hover {
 .link-button:hover {
   background: none;
 }
+/* Use case 5: buttons side by side on a reservation card */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button.secondary {
+  background: #6b7280;
+}
+
+button.secondary:hover {
+  background: #4b5563;
+}

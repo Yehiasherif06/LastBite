@@ -6,6 +6,7 @@ import Register from './pages/Register.jsx';
 import Login from './pages/Login.jsx';
 import Profile from './pages/Profile.jsx';
 import NotFound from './pages/NotFound.jsx';
+import TodayReservations from './pages/TodayReservations.jsx';
 
 function App() {
   return (
@@ -25,6 +26,14 @@ function App() {
             }
           />
           {/* Each member adds the routes for their pages here */}
+          <Route
+            path="/reservations/today"
+            element={
+              <ProtectedRoute>
+                <TodayReservations />
+              </ProtectedRoute>
+            }
+          />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
