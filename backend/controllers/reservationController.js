@@ -41,7 +41,8 @@ const reserveDeal = async (req, res) => {
     );
     if (!updated) {
       const fresh = await Deal.findById(deal._id);
-      return res.status(400).json({ message: `Only ${fresh ? fresh.quantityLeft : 0} left` });
+      const quantityLeft = fresh?.quantityLeft ?? 0;
+      return res.status(400).json({ message: `Only ${quantityLeft} left`, quantityLeft });
     }
 
     const reservation = await Reservation.create({
@@ -56,6 +57,10 @@ const reserveDeal = async (req, res) => {
       _id: reservation._id,
       pickupCode: reservation.pickupCode,
       quantity: reservation.quantity,
+      totalPrice: Number((quantity * updated.discountedPrice).toLocaleString('en-US', {
+        maximumFractionDigits: 2,
+        useGrouping: false,
+      })),
       status: reservation.status,
       dealTitle: deal.title,
       shopName: deal.shop.name,
